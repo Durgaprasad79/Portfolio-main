@@ -1,0 +1,59 @@
+'use client'
+
+import { BubbleBackground } from "@/components/ui/shadcn-io/bubble-background";
+ 
+import { SparklesCore } from "@/components/ui/shadcn-io/sparkles";
+import { BackgroundCircles } from "@/components/ui/shadcn-io/background-circles";
+ 
+import TrueFocus from "@/components/TrueFocus";
+import { GithubIcon } from "lucide-react";
+import { Button } from "@/components/ui/button";
+ 
+ 
+ 
+  
+
+export default function Hero() {
+  return (
+    <div className="relative min-h-screen bg-black overflow-hidden">
+      {/* Sparkles Layer */}
+      
+      
+
+      {/* Bubble Background */}    {/* Navbar */}
+ 
+ 
+      
+
+          <nav className=" top-0 left-0 w-full flex flex-col sm:flex-row items-center justify-between px-6 py-4 gap-4 bg-black z-50  ">
+          <a href="#" className="text-white text-lg font-bold">
+            <div className="text-sm font-semibold text-white">
+              <TrueFocus 
+                sentence=" DURGAPRASAD NANEPALLI"
+                manualMode={false}
+                blurAmount={1}
+                borderColor="transparent"
+                animationDuration={2}
+                pauseBetweenAnimations={1}
+              />
+            </div>
+          </a>
+          <div>
+             
+            <a href="https://github.com/Durgaprasad79"target="_blank">
+          <Button  
+            variant="outline" 
+            size="sm" 
+            className="text-white border-white hover:bg-white hover:text-black transition-colors duration-300"
+          >
+            <GithubIcon className="mr-2 h-4 w-4"/> Github
+          </Button> </a> </div>
+        </nav>
+ 
+        {/* Background Circles */}
+        <BackgroundCircles />
+      
+     </div>
+  
+  );
+}
